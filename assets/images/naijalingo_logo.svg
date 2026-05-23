@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="brand" x1="214" y1="242" x2="817" y2="796" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10C879"/>
+      <stop offset="0.5" stop-color="#0894C8"/>
+      <stop offset="1" stop-color="#1457F2"/>
+    </linearGradient>
+    <clipPath id="mapClip">
+      <path d="M365 350c38-20 73-3 104 23 22 18 45-9 76-8 27 1 46 24 72 6 38-26 80-31 116-16-12 33-1 70-28 93-36 30-56 73-108 62-28-6-47 27-69 43-48 33-113 32-154-8-38-36-58-117-9-195z"/>
+    </clipPath>
+    <pattern id="lines" width="78" height="78" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="78" height="78" fill="none"/>
+      <path d="M0 16H78M0 39H78M0 62H78" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="11"/>
+      <path d="M16 0V78M39 0V78M62 0V78" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="7"/>
+    </pattern>
+  </defs>
+  <rect width="1024" height="1024" rx="212" fill="#FFFFFF"/>
+  <path d="M275 721 207 811l112-39c61 42 133 64 208 64 197 0 357-141 357-315S724 206 527 206 170 347 170 521c0 76 31 146 105 200z"
+        fill="none" stroke="url(#brand)" stroke-width="63" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M365 350c38-20 73-3 104 23 22 18 45-9 76-8 27 1 46 24 72 6 38-26 80-31 116-16-12 33-1 70-28 93-36 30-56 73-108 62-28-6-47 27-69 43-48 33-113 32-154-8-38-36-58-117-9-195z"
+        fill="url(#brand)"/>
+  <g clip-path="url(#mapClip)">
+    <rect x="320" y="310" width="450" height="300" fill="url(#lines)"/>
+    <circle cx="401" cy="469" r="34" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="12"/>
+    <path d="M426 386 528 488 630 386M403 550 520 433 657 570" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="16"/>
+  </g>
+</svg>
